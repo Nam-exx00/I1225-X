@@ -12,8 +12,6 @@
 6. Data Compare
 7. Condition Jump
 8. Memory Operation
-9. Information Query
-10. System Operation
 
 ## I-Type Teleport
 
@@ -76,15 +74,5 @@
 | `str` | `10` | Set `ram[val]` to `prm`. |
 | `lds` | `11` | Set `val` to `ram[val..val+1]`. |
 | `strs` | `12` | Set `ram[val..val+1]` to `prm`. |
-
-## Information Query
-
-| Opcode | Byte | Action |
-|-|-|-|
-| `inf` | `13` | Use `val` to query information. |
-
-## System Operation
-
-| Opcode | Byte | Action |
-|-|-|-|
-| `sys` | `14` | Execute system operation, system operation defined from designer. |
+| `wit` | `13` | Repeat read `ram[val]` until `ram[val]` equals `prm`.  |
+| `wits` | `14` | Repeat read `ram[val..val+1]` until `ram[val]` equals `prm`.  |
