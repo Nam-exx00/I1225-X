@@ -16,6 +16,7 @@
 - At Least `8` Registers
 - Only `22` instructions in the standard module.
 - At Least 16-Bit Width
+- `4` Modules
 
 ## Map
 

@@ -1,4 +1,4 @@
-# NamuhIma Technology I1225-X Instruction Set Architecture Standard Module Register & Memory Model
+# NamuhIma Technology I1225-X Instruction Set Architecture Long Module Register & Memory Model
 
 ## Content
 
@@ -16,4 +16,4 @@
 
 | Register | Width (Unit: Bit) | Count | Bind |
 |-|-|-|-|
-| `tmp` | `32` | At least `8`. Max `(2 ^ 32) - 1`. | `tmp[0]` binds instruction pointer. |
+| `tmp` | `32` | At least `8`. Max `(2 ^ 32) - 1`. | `tmp[0]` binds instruction pointer. (Unit: Byte) |

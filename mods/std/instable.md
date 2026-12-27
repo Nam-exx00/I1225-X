@@ -18,8 +18,8 @@
 | Opcode | Bit | Action |
 |-|-|-|
 | `lim` | `00` | Set `val` to `imm`. |
-| `aim` | `01` | Perform addition with `val` and `imm`, result at `val`. |
-| `bim` | `10` | Perform a left shift on `val` and `imm`, result at `val`. |
+| `aim` | `01` | Perform addition with `val` and `imm`, and store the result in `val`. |
+| `bim` | `10` | Perform a left shift on `val` and `imm`, and store the result in `val`. |
 
 ## R-Type Teleport
 
@@ -33,24 +33,24 @@
 
 | Opcode | Byte | Action |
 |-|-|-|
-| `add` | `03` | Perform addtion on `val` and `prm`, result at `val`. |
-| `sub` | `04` | Perform subtraction on `val` and `prm`, result at `val`. |
+| `add` | `03` | Perform addtion on `val` and `prm`, and store the result in `val`. |
+| `sub` | `04` | Perform subtraction on `val` and `prm`, and store the result in `val`. |
 
 ## Bitwise Operation
 
 | Opcode | Byte | Action |
 |-|-|-|
-| `and` | `05` | Perform an AND operation on `val` and `prm`, result at `val`. |
-| `or` | `06` | Perform an OR operation on `val` and `prm`, result at `val`. |
-| `xor` | `07` | Perform an XOR operation on `val` and `prm`, result at `val`. |
+| `and` | `05` | Perform an AND operation on `val` and `prm`, and store the result in `val`. |
+| `or` | `06` | Perform an OR operation on `val` and `prm`, and store the result in `val`. |
+| `xor` | `07` | Perform an XOR operation on `val` and `prm`, and store the result in `val`. |
 
 ## Shift Operation
 
 | Opcode | Byte | Action |
 |-|-|-|
-| `lsf` | `08` | Perform a left shift on `val` and `prm`, result at `val`. |
-| `rsf` | `09` | Perform a right shift on `val` and `prm`, result at `val`. |
-| `ars` | `0A` | Perform an arithmetic right shift on `val` and `prm`, result at `val`. |
+| `lsf` | `08` | Perform a left shift on `val` and `prm`, and store the result in `val`. |
+| `rsf` | `09` | Perform a right shift on `val` and `prm`, and store the result in `val`. |
+| `ars` | `0A` | Perform an arithmetic right shift on `val` and `prm`, and store the result in `val`. |
 
 ## Data Compare
 
