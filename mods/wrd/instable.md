@@ -4,6 +4,6 @@
 
 | Opcode | Byte | Action |
 |-|-|-|
-| `ldw` | `15` | Set `val` to `ram[val..val+3]`. |
-| `strw` | `16` | Set `ram[val..val+3]` to `prm`. |
-| `witw` | `17` | Repeat read `ram[val..val+3]` until `ram[val]` equals `prm`.  |
+| `ldw` | `13` | Set `val` to `ram[val..val+3]`. |
+| `strw` | `14` | Set `ram[val..val+3]` to `prm`. |
+| `witw` | `15` | Repeat read `ram[val..val+3]` until `ram[val]` equals `prm`.  |

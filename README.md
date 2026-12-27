@@ -14,7 +14,7 @@
 
 - Created & Designed By **Nam_exx00**
 - At Least `8` Registers
-- Only `24` instructions in the standard module.
+- Only `22` instructions in the standard module.
 - At Least 16-Bit Width
 
 ## Map

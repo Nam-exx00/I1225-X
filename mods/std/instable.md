@@ -74,5 +74,3 @@
 | `str` | `10` | Set `ram[val]` to `prm`. |
 | `lds` | `11` | Set `val` to `ram[val..val+1]`. |
 | `strs` | `12` | Set `ram[val..val+1]` to `prm`. |
-| `wit` | `13` | Repeat read `ram[val]` until `ram[val]` equals `prm`.  |
-| `wits` | `14` | Repeat read `ram[val..val+1]` until `ram[val]` equals `prm`.  |

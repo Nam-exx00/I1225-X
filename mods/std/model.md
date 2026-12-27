@@ -18,7 +18,7 @@
 
 | Register | Width (Unit: Bit) | Count | Bind |
 |-|-|-|-|
-| `tmp` | `16` | At least `8`. Max `(2 ^ 16) - 1`. | `tmp[0]` binds instruction pointer. |
+| `tmp` | `16` | At least `8`. Max `(2 ^ 16) - 1`. | `tmp[0]` binds instruction pointer (Unit: Byte). |
 
 ## Memory Item
 
